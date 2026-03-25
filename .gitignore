@@ -1,0 +1,19 @@
+# Ambientes Virtuais
+.venv/
+venv/
+env/
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Configurações locais do Streamlit (se for criado no futuro)
+.streamlit/secrets.toml
+
+# Banco de dados da Biblioteca
+*.csv
+*.json
+
+# Variáveis de ambiente
+.env

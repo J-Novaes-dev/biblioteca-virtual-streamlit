@@ -1,0 +1,1 @@
+# Sem o __init__.py a pasta é apenas um diretório de arquivos. Com ele a pasta vira uma biblioteca importável (import pasta.arquivo).
